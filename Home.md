@@ -24,8 +24,11 @@ Secondary questions will only be studied as by-products, while the primary quest
 **User Study**
 
 Use Case 1: Pre-Recorded Live Voice Command (Ground Truth)
+
 Use Case 2: Ground Truth + Highlight
+
 Use Case 3: Ground Truth + Avatar
+
 Use Case 4: Ground Truth + Highlight + Avatar
 
 **Assumptions**
