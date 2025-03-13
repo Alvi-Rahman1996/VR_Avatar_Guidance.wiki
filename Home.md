@@ -1,4 +1,5 @@
 **Title of the Thesis: Task Performance Check of Human-to-Human Interaction Focusing Live Audio-Visual Guidance in Fire Hazardous Extraordinary Environment**
+
 **Short Name: VR Avatar Guidance**
 
 **Features Tested**
@@ -36,3 +37,5 @@ Use Case 4: Ground Truth + Highlight + Avatar
 
 The victim is wearing a smart glass and that takes care of all the communications such as video calls and scanning of environments, enabling an Augmented version of the room, allowing the highlighting of objects, generation of an avatar.
 The remote user is a very skilled and experienced fire officer who just by receiving feedback from a live voice call can predict some detailed idea of the environment, and condition of the victim, and can easily guide the victim very well.
+
+Project Showcase:https://drive.google.com/file/d/1GhTXXndgvg1Ri-XYFI3nukBQcIxBH5Xa/view?usp=sharing
