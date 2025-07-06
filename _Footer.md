@@ -5,7 +5,7 @@ We know in the real world disasters could happen for any reason and fire-hazardo
 Ethical Permission: The thesis was also approved by the ethical committee of TU Ilmenau 13 TC. 
 [Ethikvotum_2024-11_203_FoA_Rahman_git.pdf](https://github.com/user-attachments/files/21088068/Ethikvotum_2024-11_203_FoA_Rahman_git.pdf)
 
-Data Zenodo:https://zenodo.org/records/15823895?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjZlZTg1MmEyLWQ3NjAtNGMwZC04NTcyLTk5MzU3YTgxM2VhYSIsImRhdGEiOnt9LCJyYW5kb20iOiI1YzIwMTgxNjcyMjg4ODJmMjU4MzkzNzJiMzAwN2ZhZSJ9.8SxqsZq7EYuu30wcoDYMLRLmJkbPW9S-N7w13bOWaepCusJFJAG5-DxLTa3w4GjDnC-107BzG9YA2Oyl3vsIiw
+Data Zenodo:[10.5281/zenodo.15823894](https://doi.org/10.5281/zenodo.15823894)
 
 Short Analysis:
 ![Primary](https://github.com/user-attachments/assets/c7b97b50-9070-4284-bdcf-586f3792990a)
