@@ -11,6 +11,4 @@ Short Analysis:
 
 Prototype showcase of the research:https://drive.google.com/file/d/1GhTXXndgvg1Ri-XYFI3nukBQcIxBH5Xa/view?usp=sharing
 
-Project Showcase:https://drive.google.com/file/d/1GhTXXndgvg1Ri-XYFI3nukBQcIxBH5Xa/view?usp=sharing
-
 
