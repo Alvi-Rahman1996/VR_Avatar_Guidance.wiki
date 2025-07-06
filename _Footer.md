@@ -8,6 +8,8 @@ Ethical Permission: The thesis was also approved by the ethical committee of TU 
 Data Zenodo:
 
 Short Analysis:
+![Primary](https://github.com/user-attachments/assets/c7b97b50-9070-4284-bdcf-586f3792990a)
+
 
 Prototype showcase of the research:https://drive.google.com/file/d/1GhTXXndgvg1Ri-XYFI3nukBQcIxBH5Xa/view?usp=sharing
 
